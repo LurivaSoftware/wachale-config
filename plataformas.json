@@ -1,0 +1,16 @@
+{
+  "revision": 1,
+  "plataformas": {
+    "generico": {
+      "apagada": false,
+      "esperaSegundos": 15
+    },
+    "netflix": {
+      "apagada": false,
+      "contenedor": [".watch-video--player-view", ".watch-video", "[data-uia='player']"],
+      "textoEnPantalla": [".player-timedtext-text-container", ".player-timedtext"],
+      "ocultar": [".player-timedtext"],
+      "esperaSegundos": 20
+    }
+  }
+}
