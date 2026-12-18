@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "plataformas": {
     "generico": {
       "apagada": false,
@@ -7,10 +7,71 @@
     },
     "netflix": {
       "apagada": false,
-      "contenedor": [".watch-video--player-view", ".watch-video", "[data-uia='player']"],
-      "textoEnPantalla": [".player-timedtext-text-container", ".player-timedtext"],
-      "ocultar": [".player-timedtext"],
+      "contenedor": [
+        ".watch-video--player-view",
+        ".watch-video",
+        "[data-uia='player']"
+      ],
+      "textoEnPantalla": [
+        ".player-timedtext-text-container",
+        ".player-timedtext"
+      ],
+      "ocultar": [
+        ".player-timedtext"
+      ],
       "esperaSegundos": 20
+    },
+    "prime": {
+      "apagada": false,
+      "contenedor": [
+        ".dv-player-fullscreen",
+        "#dv-web-player"
+      ],
+      "textoEnPantalla": [
+        ".atvwebplayersdk-captions-text"
+      ],
+      "ocultar": [
+        ".atvwebplayersdk-captions-text"
+      ],
+      "esperaSegundos": 25
+    },
+    "max": {
+      "apagada": false,
+      "contenedor": [
+        "#playerContainer",
+        "[class*=\"PlayerRootContainer\"]"
+      ],
+      "textoEnPantalla": [
+        "[data-testid=\"caption_renderer_overlay\"]"
+      ],
+      "ocultar": [
+        "[data-testid=\"caption_renderer_overlay\"]"
+      ],
+      "esperaSegundos": 25
+    },
+    "disney": {
+      "apagada": false,
+      "contenedor": [
+        "disney-web-player",
+        ".btm-media-client"
+      ],
+      "ocultar": [
+        "timed-text-override-region"
+      ],
+      "esperaSegundos": 25
+    },
+    "paramount": {
+      "apagada": false,
+      "contenedor": [
+        ".player-wrapper"
+      ],
+      "textoEnPantalla": [
+        "[class*=\"cc-renderer\"]"
+      ],
+      "ocultar": [
+        "[class*=\"cc-renderer\"]"
+      ],
+      "esperaSegundos": 25
     }
   }
 }
